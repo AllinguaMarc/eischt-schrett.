@@ -1,0 +1,1938 @@
+{
+ "titel": "Éischt Schrëtt",
+ "lektiounen": [
+  {
+   "id": "l1",
+   "nr": 1,
+   "titel": "Moien!",
+   "zil": "Moien an Äddi soen a froen, wéi et geet.",
+   "bild": "tageszeiten",
+   "deeler": [
+    {
+     "tab": "wierder",
+     "typ": "kaarten",
+     "titel": "Moien soen",
+     "track": 1,
+     "items": [
+      {
+       "lb": "Moien!",
+       "info": "de ganzen Dag"
+      },
+      {
+       "lb": "Gudde Moien!",
+       "info": "de Moien",
+       "bild": "item-tz-moien"
+      },
+      {
+       "lb": "Gudde Mëtteg!",
+       "info": "de Mëtteg",
+       "bild": "item-tz-metteg"
+      },
+      {
+       "lb": "Gudden Owend!",
+       "info": "den Owend",
+       "bild": "item-tz-owend"
+      },
+      {
+       "lb": "Gutt Nuecht!",
+       "info": "an der Nuecht",
+       "bild": "item-tz-nuecht"
+      },
+      {
+       "lb": "Salut! / Hallo!",
+       "info": "mat Frënn"
+      }
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "chips",
+     "titel": "Äddi soen",
+     "items": [
+      "Äddi!",
+      "Awar! (mat Frënn)",
+      "Bis muer!",
+      "Bis herno!",
+      "Bis geschwënn!",
+      "Schéinen Owend!",
+      "Schéine Weekend!",
+      "Schéine Feierowend!"
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "chips",
+     "titel": "Wichteg Wierder",
+     "items": [
+      "Merci!",
+      "Villmools merci!",
+      "Wann ech gelift. (w.e.g.)",
+      "Pardon!",
+      "Entschëllegt!",
+      "Jo. / Nee."
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "tipp",
+     "titel": "Gutt ze wëssen: du oder Dir?",
+     "items": [
+      "du: Famill, Frënn, Kanner – an dacks och Kolleegen.",
+      "Dir: formell, Leit, déi een net kennt."
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Dialog 1 – am Büro",
+     "track": 2,
+     "rees": [
+      {
+       "wie": "Här Lopes",
+       "text": "Moien, Madame Schmit!"
+      },
+      {
+       "wie": "Madame Schmit",
+       "text": "Moien, Här Lopes! Wéi geet et Iech?"
+      },
+      {
+       "wie": "Här Lopes",
+       "text": "Gutt, merci. An Iech?"
+      },
+      {
+       "wie": "Madame Schmit",
+       "text": "Och gutt, merci."
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Dialog 2 – mat Frënn",
+     "track": 2,
+     "start": 5,
+     "rees": [
+      {
+       "wie": "Tom",
+       "text": "Salut, Lena!"
+      },
+      {
+       "wie": "Lena",
+       "text": "Salut, Tom! Wéi geet et dir?"
+      },
+      {
+       "wie": "Tom",
+       "text": "Super! An dir?"
+      },
+      {
+       "wie": "Lena",
+       "text": "Et geet ..."
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "stëmmung",
+     "titel": "Wéi geet et Iech haut?",
+     "items": [
+      "Super!",
+      "Ganz gutt!",
+      "Gutt.",
+      "Et geet.",
+      "Net sou gutt."
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Dialog 3 – um Arrêt",
+     "track": 3,
+     "verstoppt": true,
+     "rees": [
+      {
+       "wie": "Madame Santos",
+       "text": "Moien, Här Weber!"
+      },
+      {
+       "wie": "Här Weber",
+       "text": "Ah, Moien, Madame Santos! Wéi geet et Iech?"
+      },
+      {
+       "wie": "Madame Santos",
+       "text": "Net sou gutt. Ech sinn haut midd."
+      },
+      {
+       "wie": "Här Weber",
+       "text": "Oh! Bon, dann e schéine Feierowend!"
+      },
+      {
+       "wie": "Madame Santos",
+       "text": "Merci, Iech och. Äddi!"
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "quiz",
+     "titel": "Aufgab: Lauschtert den Dialog 3.",
+     "froen": [
+      {
+       "fro": "Wéi geet et der Madame Santos?",
+       "optiounen": [
+        "Super",
+        "Gutt",
+        "Net sou gutt"
+       ],
+       "richteg": 2
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Verstoen: Dialog 1 an 2",
+     "froen": [
+      {
+       "fro": "Wéi geet et dem Här Lopes?",
+       "optiounen": [
+        "Super!",
+        "Gutt.",
+        "Net sou gutt."
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Wéi geet et dem Lena?",
+       "optiounen": [
+        "Super!",
+        "Gutt.",
+        "Et geet."
+       ],
+       "richteg": 2
+      },
+      {
+       "fro": "Wien seet „Wéi geet et dir?\"",
+       "optiounen": [
+        "d'Madame Schmit",
+        "d'Lena",
+        "den Här Lopes"
+       ],
+       "richteg": 1
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Wat seet Dir?",
+     "froen": [
+      {
+       "fro": "Et ass 8 Auer. Dir kommt an de Büro.",
+       "bild": "item-sit1",
+       "optiounen": [
+        "Gudde Moien!",
+        "Gutt Nuecht!",
+        "Schéine Weekend!"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "Et ass 18 Auer. Dir gitt heem.",
+       "bild": "item-sit2",
+       "optiounen": [
+        "Gudde Moien!",
+        "Schéinen Owend!",
+        "Merci!"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Et ass Freideg, 17 Auer. Dir gitt heem.",
+       "bild": "item-sit3",
+       "optiounen": [
+        "Gudde Mëtteg!",
+        "Pardon!",
+        "Schéine Weekend!"
+       ],
+       "richteg": 2
+      },
+      {
+       "fro": "E Kolleeg gëtt Iech e Kaffi.",
+       "bild": "item-sit4",
+       "optiounen": [
+        "Merci!",
+        "Äddi!",
+        "Gutt Nuecht!"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "Dir kommt ze spéit an de Cours.",
+       "bild": "item-sit5",
+       "optiounen": [
+        "Super!",
+        "Bis muer!",
+        "Entschëllegt!"
+       ],
+       "richteg": 2
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "cours",
+     "titel": "Am Cours",
+     "items": [
+      {
+       "ic": "pair",
+       "text": "Zu zwee: Spillt d'Dialogen 1 an 2 mat Ären eegenen Nimm."
+      },
+      {
+       "ic": "group",
+       "text": "An der Grupp – Moien-Ronn: Gitt duerch d'Klass. Sot all Persoun Moien a frot: „Wéi geet et?\""
+      },
+      {
+       "ic": "phone",
+       "text": "Um Handy: Schreift engem Kolleeg eng kuerz Noriicht op Lëtzebuergesch: Sot Moien a frot, wéi et geet."
+      }
+     ]
+    },
+    {
+     "tab": "kann",
+     "typ": "check",
+     "titel": "Dat kann ech!",
+     "items": [
+      "Ech kann Moien an Äddi soen.",
+      "Ech kann froen: „Wéi geet et?\"",
+      "Ech kann soen, wéi et mir geet.",
+      "Ech kann Merci soen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "nr": 2,
+   "titel": "Ech sinn ...",
+   "zil": "Soen, wéi ech heeschen, wou ech wunnen a wat ech schaffen.",
+   "bild": "portraiten",
+   "deeler": [
+    {
+     "tab": "wierder",
+     "typ": "tabell",
+     "titel": "Froen an Äntwerten",
+     "koppen": [
+      "Dir",
+      "du",
+      "Äntwert"
+     ],
+     "reien": [
+      [
+       "Wéi heescht Dir?",
+       "Wéi heeschs du?",
+       "Ech heeschen ... / Mäin Numm ass ..."
+      ],
+      [
+       "Wou kommt Dir hier?",
+       "Wou kënns du hier?",
+       "Ech kommen aus ..."
+      ],
+      [
+       "Wou wunnt Dir?",
+       "Wou wunns du?",
+       "Ech wunnen zu ... / an der Stad."
+      ],
+      [
+       "Wat schafft Dir?",
+       "Wat schaffs du?",
+       "Ech sinn ... / Ech schaffe bei ..."
+      ],
+      [
+       "Wéi al sidd Dir?",
+       "Wéi al bass du?",
+       "Ech sinn 32 Joer al."
+      ]
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "kaarten",
+     "titel": "Beruffer",
+     "items": [
+      {
+       "lb": "Informatiker",
+       "info": "Informatikerin",
+       "bild": "item-j-info"
+      },
+      {
+       "lb": "Ingenieur",
+       "info": "Ingenieurin",
+       "bild": "item-j-ing"
+      },
+      {
+       "lb": "Infirmier",
+       "info": "Infirmière",
+       "bild": "item-j-inf"
+      },
+      {
+       "lb": "Verkeefer",
+       "info": "Verkeeferin",
+       "bild": "item-j-verk"
+      },
+      {
+       "lb": "Kach",
+       "info": "Kächin",
+       "bild": "item-j-kach"
+      },
+      {
+       "lb": "Student",
+       "info": "Studentin",
+       "bild": "item-j-stud"
+      }
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "tipp",
+     "titel": "Gutt ze wëssen: d'n-Regel",
+     "items": [
+      "Virun a, e, i, o, u an n, d, t, z, h bleift d'n. Virun deenen anere Buschtawe fält et ewech.",
+      "Ech heeschen Ahmed. – Ech heesche Sofia.",
+      "Ech kommen aus Portugal. – Ech wunnen zu Esch.",
+      "Ech sinn Informatiker. – Ech si Kach."
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "profiler",
+     "titel": "Véier Kolleege stellen sech vir",
+     "track": 4,
+     "items": [
+      {
+       "numm": "Sofia",
+       "bild": "item-p-sofia",
+       "text": "Moien! Ech heesche Sofia Ferreira. Ech kommen aus Portugal. Ech wunnen zu Esch. Ech sinn Infirmière. Ech schaffen am Spidol."
+      },
+      {
+       "numm": "Marc",
+       "bild": "item-p-marc",
+       "text": "Moien! Mäin Numm ass Marc Dubois. Ech kommen aus Frankräich. Ech wunnen zu Metz. Ech sinn Informatiker bei enger Bank. All Dag huelen ech den Zuch."
+      },
+      {
+       "numm": "Jana",
+       "bild": "item-p-jana",
+       "text": "Moien! Ech heesche Jana Becker. Ech kommen aus Däitschland. Ech wunnen zu Tréier. Ech sinn Assistentin. Ech schaffen zu Munsbach."
+      },
+      {
+       "numm": "Ahmed",
+       "bild": "item-p-ahmed",
+       "text": "Moien! Ech heeschen Ahmed Benali. Ech kommen aus Marokko. Ech wunnen an der Stad. Ech si Kach an engem Restaurant."
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Dialog – den éischten Owend am Cours",
+     "track": 5,
+     "verstoppt": true,
+     "rees": [
+      {
+       "wie": "Paul",
+       "text": "Moien! Ech heesche Paul. Ech kommen aus der Belsch. Ech wunnen zu Arel. Ech sinn Ingenieur."
+      },
+      {
+       "wie": "Maria",
+       "text": "Moien! Ech si Maria. Ech kommen aus Italien. Ech wunnen zu Diddeleng. Ech sinn Infirmière."
+      },
+      {
+       "wie": "Tomasz",
+       "text": "Moien! Mäin Numm ass Tomasz. Ech kommen aus Polen. Ech wunnen an der Stad. Ech si Kach."
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "zouuerdnen",
+     "titel": "Aufgab: Lauschtert a fëllt d'Tabell aus.",
+     "koppen": [
+      "Land",
+      "Wunnuert",
+      "Beruff"
+     ],
+     "optiounen": [
+      [
+       "d'Belsch",
+       "Italien",
+       "Polen"
+      ],
+      [
+       "Arel",
+       "Diddeleng",
+       "an der Stad"
+      ],
+      [
+       "Ingenieur",
+       "Infirmière",
+       "Kach"
+      ]
+     ],
+     "reien": [
+      {
+       "numm": "Paul",
+       "richteg": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "numm": "Maria",
+       "richteg": [
+        1,
+        1,
+        1
+       ]
+      },
+      {
+       "numm": "Tomasz",
+       "richteg": [
+        2,
+        2,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Wien ass dat?",
+     "froen": [
+      {
+       "fro": "Wien wunnt zu Metz?",
+       "optiounen": [
+        "Sofia",
+        "Marc",
+        "Jana",
+        "Ahmed"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Wien schafft am Spidol?",
+       "optiounen": [
+        "Sofia",
+        "Marc",
+        "Jana",
+        "Ahmed"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "Wien kënnt aus Marokko?",
+       "optiounen": [
+        "Sofia",
+        "Marc",
+        "Jana",
+        "Ahmed"
+       ],
+       "richteg": 3
+      },
+      {
+       "fro": "Wien ass Assistentin?",
+       "optiounen": [
+        "Sofia",
+        "Marc",
+        "Jana",
+        "Ahmed"
+       ],
+       "richteg": 2
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "D'n-Regel: wat ass richteg?",
+     "froen": [
+      {
+       "fro": "Ech ... Anna.",
+       "optiounen": [
+        "heeschen",
+        "heesche"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "Ech ... Marc.",
+       "optiounen": [
+        "heeschen",
+        "heesche"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Ech ... aus Portugal.",
+       "optiounen": [
+        "kommen",
+        "komme"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "Ech ... zu Esch.",
+       "optiounen": [
+        "wunnen",
+        "wunne"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "Ech ... Kach.",
+       "optiounen": [
+        "sinn",
+        "si"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Ech ... Informatiker.",
+       "optiounen": [
+        "sinn",
+        "si"
+       ],
+       "richteg": 0
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "badge",
+     "titel": "Mäi Badge",
+     "felder": [
+      "Virnumm",
+      "Familljennumm",
+      "Land",
+      "Wunnuert",
+      "Beruff"
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "cours",
+     "titel": "Am Cours",
+     "items": [
+      {
+       "ic": "pair",
+       "text": "Zu zwee – de Badge: Frot Äre Partner a fëllt säi Badge aus."
+      },
+      {
+       "ic": "group",
+       "text": "An der Grupp – Speed-Dating: Zwou Minutte pro Persoun: Moien soen, froen, äntweren. Dann stellt Dir eng Persoun vir."
+      },
+      {
+       "ic": "phone",
+       "text": "Um Handy: Schreift Äre Profil fir de Chat vun der Firma: dräi kuerz Sätz."
+      }
+     ]
+    },
+    {
+     "tab": "kann",
+     "typ": "check",
+     "titel": "Dat kann ech!",
+     "items": [
+      "Ech kann soen, wéi ech heeschen.",
+      "Ech kann soen, wou ech wunnen a wat ech schaffen.",
+      "Ech kann eng Persoun froen: „Wéi heescht Dir?\", „Wou wunnt Dir?\"",
+      "Ech kann eng Persoun virstellen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "nr": 3,
+   "titel": "A, B, C",
+   "zil": "D'Buschtawen, mäin Numm a meng E-Mail-Adress buschtawéieren.",
+   "bild": "hero-abc",
+   "deeler": [
+    {
+     "tab": "wierder",
+     "typ": "kaarten",
+     "titel": "D'Alphabet",
+     "track": 6,
+     "items": [
+      {
+       "lb": "A",
+       "info": "Apel",
+       "bild": "item-abc-a"
+      },
+      {
+       "lb": "B",
+       "info": "Bus",
+       "bild": "item-abc-b"
+      },
+      {
+       "lb": "C",
+       "info": "Café",
+       "bild": "item-abc-c"
+      },
+      {
+       "lb": "D",
+       "info": "Dësch",
+       "bild": "item-abc-d"
+      },
+      {
+       "lb": "E",
+       "info": "Ee",
+       "bild": "item-abc-e"
+      },
+      {
+       "lb": "F",
+       "info": "Fra",
+       "bild": "item-abc-f"
+      },
+      {
+       "lb": "G",
+       "info": "Gare",
+       "bild": "item-abc-g"
+      },
+      {
+       "lb": "H",
+       "info": "Haus",
+       "bild": "item-abc-h"
+      },
+      {
+       "lb": "I",
+       "info": "Iesel",
+       "bild": "item-abc-i"
+      },
+      {
+       "lb": "J",
+       "info": "Joer",
+       "bild": "item-abc-j"
+      },
+      {
+       "lb": "K",
+       "info": "Kaffi",
+       "bild": "item-abc-k"
+      },
+      {
+       "lb": "L",
+       "info": "Lëtzebuerg",
+       "bild": "item-abc-l"
+      },
+      {
+       "lb": "M",
+       "info": "Mamm",
+       "bild": "item-abc-m"
+      },
+      {
+       "lb": "N",
+       "info": "Numm",
+       "bild": "item-abc-n"
+      },
+      {
+       "lb": "O",
+       "info": "Owend",
+       "bild": "item-abc-o"
+      },
+      {
+       "lb": "P",
+       "info": "Papp",
+       "bild": "item-abc-p"
+      },
+      {
+       "lb": "Q",
+       "info": "Quetsch",
+       "bild": "item-abc-q"
+      },
+      {
+       "lb": "R",
+       "info": "Restaurant",
+       "bild": "item-abc-r"
+      },
+      {
+       "lb": "S",
+       "info": "Stad",
+       "bild": "item-abc-s"
+      },
+      {
+       "lb": "T",
+       "info": "Tram",
+       "bild": "item-abc-t"
+      },
+      {
+       "lb": "U",
+       "info": "Ufank",
+       "bild": "item-abc-u"
+      },
+      {
+       "lb": "V",
+       "info": "Vëlo",
+       "bild": "item-abc-v"
+      },
+      {
+       "lb": "W",
+       "info": "Waasser",
+       "bild": "item-abc-w"
+      },
+      {
+       "lb": "X",
+       "info": "Xylophon",
+       "bild": "item-abc-x"
+      },
+      {
+       "lb": "Y",
+       "info": "Yoga",
+       "bild": "item-abc-y"
+      },
+      {
+       "lb": "Z",
+       "info": "Zuch",
+       "bild": "item-abc-z"
+      }
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "tipp",
+     "titel": "Lëtzebuergesch Buschtawen",
+     "items": [
+      "é – Kéis",
+      "ë – Dësch",
+      "ä – Bäckerei"
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "tabell",
+     "titel": "E-Mail-Adressen",
+     "koppen": [
+      "Zeechen",
+      "Mir soen"
+     ],
+     "reien": [
+      [
+       "@",
+       "at"
+      ],
+      [
+       ".",
+       "Punkt"
+      ],
+      [
+       "-",
+       "Bindestréch"
+      ],
+      [
+       "_",
+       "Ënnerstréch"
+      ],
+      [
+       "ff",
+       "Duebel-F"
+      ]
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Wéi schreift een dat?",
+     "track": 7,
+     "rees": [
+      {
+       "wie": "Här Wolff",
+       "text": "Mäin Numm ass Wolff."
+      },
+      {
+       "wie": "Receptioun",
+       "text": "Wéi w.e.g.? Kënnt Dir dat buschtawéieren?"
+      },
+      {
+       "wie": "Här Wolff",
+       "text": "W – O – Duebel-F."
+      },
+      {
+       "wie": "Receptioun",
+       "text": "Ah, Wolff. Merci!"
+      },
+      {
+       "wie": "Receptioun",
+       "text": "A wéi ass Är E-Mail-Adress?"
+      },
+      {
+       "wie": "Här Wolff",
+       "text": "paul punkt wolff at mail punkt lu."
+      },
+      {
+       "wie": "Receptioun",
+       "text": "paul.wolff@mail.lu – merci!"
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "kaarten",
+     "titel": "Lëtzebuerger Plazen",
+     "track": 8,
+     "items": [
+      {
+       "lb": "Esch",
+       "info": "E-S-C-H"
+      },
+      {
+       "lb": "Diddeleng",
+       "info": "D-I-D-D-E-L-E-N-G"
+      },
+      {
+       "lb": "Mersch",
+       "info": "M-E-R-S-C-H"
+      },
+      {
+       "lb": "Wiltz",
+       "info": "W-I-L-T-Z"
+      },
+      {
+       "lb": "Vianden",
+       "info": "V-I-A-N-N-E-N"
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Dialog – um Telefon",
+     "track": 9,
+     "verstoppt": true,
+     "rees": [
+      {
+       "wie": "Lux-Tech",
+       "text": "Lux-Tech, Moien!"
+      },
+      {
+       "wie": "Anna",
+       "text": "Moien, hei ass d'Anna Kowalczyk."
+      },
+      {
+       "wie": "Lux-Tech",
+       "text": "Wéi w.e.g.? Kënnt Dir dat buschtawéieren?"
+      },
+      {
+       "wie": "Anna",
+       "text": "K – O – W – A – L – C – Z – Y – K."
+      },
+      {
+       "wie": "Lux-Tech",
+       "text": "Merci! An Är E-Mail-Adress?"
+      },
+      {
+       "wie": "Anna",
+       "text": "anna punkt k at post punkt lu."
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "quiz",
+     "titel": "Aufgab: Lauschtert den Dialog.",
+     "froen": [
+      {
+       "fro": "Wéi schreift een de Familljennumm?",
+       "optiounen": [
+        "Kowalski",
+        "Kowalczyk",
+        "Kovalcik"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Wéi ass d'E-Mail-Adress?",
+       "optiounen": [
+        "anna.k@post.lu",
+        "anna.k@mail.lu",
+        "anna-k@post.lu"
+       ],
+       "richteg": 0
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Mat wéi engem Buschtaf fänkt d'Wuert un?",
+     "froen": [
+      {
+       "fro": "",
+       "optiounen": [
+        "E",
+        "I",
+        "J"
+       ],
+       "richteg": 1,
+       "bild": "item-abc-i"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "Z",
+        "S",
+        "T"
+       ],
+       "richteg": 0,
+       "bild": "item-abc-z"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "K",
+        "Q",
+        "G"
+       ],
+       "richteg": 1,
+       "bild": "item-abc-q"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "V",
+        "W",
+        "F"
+       ],
+       "richteg": 1,
+       "bild": "item-abc-w"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "G",
+        "J",
+        "Ch"
+       ],
+       "richteg": 0,
+       "bild": "item-abc-g"
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Wéi seet een dat?",
+     "froen": [
+      {
+       "fro": "@",
+       "optiounen": [
+        "Punkt",
+        "at",
+        "Bindestréch"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": ".",
+       "optiounen": [
+        "Punkt",
+        "Ënnerstréch",
+        "at"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "-",
+       "optiounen": [
+        "Ënnerstréch",
+        "Punkt",
+        "Bindestréch"
+       ],
+       "richteg": 2
+      },
+      {
+       "fro": "_",
+       "optiounen": [
+        "Bindestréch",
+        "Ënnerstréch",
+        "at"
+       ],
+       "richteg": 1
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Wat ass richteg?",
+     "froen": [
+      {
+       "fro": "Dir verstitt den Numm net. Dir sot:",
+       "optiounen": [
+        "Kënnt Dir dat buschtawéieren?",
+        "Wéi geet et?",
+        "Äddi!"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "„paul punkt wolff at mail punkt lu\"",
+       "optiounen": [
+        "paul-wolff@mail.lu",
+        "paul.wolff@mail.lu",
+        "paul_wolff@mail.lu"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "M – E – R – S – C – H",
+       "optiounen": [
+        "Mamm",
+        "Metz",
+        "Mersch"
+       ],
+       "richteg": 2
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "cours",
+     "titel": "Am Cours",
+     "items": [
+      {
+       "ic": "pair",
+       "text": "Zu zwee: Buschtawéiert Äre Virnumm an Äre Familljennumm. Äre Partner schreift."
+      },
+      {
+       "ic": "group",
+       "text": "An der Grupp – Lëtzebuerger Plazen: Eng Persoun buschtawéiert, d'Klass schreift a seet d'Wuert."
+      },
+      {
+       "ic": "pair",
+       "text": "Zu zwee – E-Mail: Diktéiert Är E-Mail-Adress (oder eng Fantasie-Adress). Äre Partner schreift. Ass alles richteg?"
+      },
+      {
+       "ic": "phone",
+       "text": "Um Handy: Kuckt Är Kontakter. Buschtawéiert dräi Nimm fir Äre Partner."
+      }
+     ]
+    },
+    {
+     "tab": "kann",
+     "typ": "check",
+     "titel": "Dat kann ech!",
+     "items": [
+      "Ech kann mäin Numm buschtawéieren.",
+      "Ech kann froen: „Kënnt Dir dat buschtawéieren?\"",
+      "Ech kann eng E-Mail-Adress soen a verstoen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "nr": 4,
+   "titel": "Länner a Sproochen",
+   "zil": "Soen, wou ech hierkommen a wéi eng Sproochen ech schwätzen.",
+   "bild": "hero-lanner",
+   "deeler": [
+    {
+     "tab": "wierder",
+     "typ": "kaarten",
+     "titel": "Wou kommt Dir hier?",
+     "track": 10,
+     "items": [
+      {
+       "lb": "Lëtzebuerg",
+       "info": "Ech kommen aus Lëtzebuerg. · Lëtzebuergesch",
+       "bild": "item-flag-lu"
+      },
+      {
+       "lb": "Frankräich",
+       "info": "Ech kommen aus Frankräich. · Franséisch",
+       "bild": "item-flag-fr"
+      },
+      {
+       "lb": "d'Belsch",
+       "info": "Ech kommen aus der Belsch. · Franséisch, Hollännesch, Däitsch",
+       "bild": "item-flag-be"
+      },
+      {
+       "lb": "Däitschland",
+       "info": "Ech kommen aus Däitschland. · Däitsch",
+       "bild": "item-flag-de"
+      },
+      {
+       "lb": "Portugal",
+       "info": "Ech kommen aus Portugal. · Portugisesch",
+       "bild": "item-flag-pt"
+      },
+      {
+       "lb": "Italien",
+       "info": "Ech kommen aus Italien. · Italienesch",
+       "bild": "item-flag-it"
+      },
+      {
+       "lb": "Spuenien",
+       "info": "Ech kommen aus Spuenien. · Spuenesch",
+       "bild": "item-flag-es"
+      },
+      {
+       "lb": "Polen",
+       "info": "Ech kommen aus Polen. · Polnesch",
+       "bild": "item-flag-pl"
+      },
+      {
+       "lb": "England",
+       "info": "Ech kommen aus England. · Englesch",
+       "bild": "item-flag-en"
+      },
+      {
+       "lb": "Brasilien",
+       "info": "Ech kommen aus Brasilien. · Portugisesch",
+       "bild": "item-flag-br"
+      }
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "bild",
+     "titel": "Lëtzebuerg an d'Nopeschlänner",
+     "bild": "kaart",
+     "alt": "Kaart: Lëtzebuerg, d'Belsch, Däitschland, Frankräich; Lëtzebuerg-Stad, Esch, Arel, Tréier, Metz"
+    },
+    {
+     "tab": "wierder",
+     "typ": "chips",
+     "titel": "Wann Dir net verstitt",
+     "items": [
+      "Ech verstinn net.",
+      "Méi lues, w.e.g.!",
+      "Kënnt Dir dat widderhuelen?"
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "tipp",
+     "titel": "Gutt ze wëssen",
+     "items": [
+      "Zu Lëtzebuerg ginn et dräi administrativ Sproochen: Lëtzebuergesch, Franséisch an Däitsch.",
+      "Vill Leit schwätzen och Englesch a Portugisesch.",
+      "All Dag kommen och vill Leit aus Frankräich, aus der Belsch an aus Däitschland hei schaffen."
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Schwätzt Dir Lëtzebuergesch?",
+     "track": 11,
+     "rees": [
+      {
+       "wie": "Claire",
+       "text": "Moien! Schwätzt Dir Lëtzebuergesch?"
+      },
+      {
+       "wie": "Rui",
+       "text": "Jo, e bëssen. Ech léiere Lëtzebuergesch."
+      },
+      {
+       "wie": "Claire",
+       "text": "Super! A wéi eng Sproochen nach?"
+      },
+      {
+       "wie": "Rui",
+       "text": "Ech schwätze Franséisch an Englesch. Meng Mammesprooch ass Portugisesch."
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Dialog – den neie Kolleeg",
+     "track": 12,
+     "verstoppt": true,
+     "rees": [
+      {
+       "wie": "Kolleegin",
+       "text": "Moien! Sidd Dir nei hei?"
+      },
+      {
+       "wie": "Luca",
+       "text": "Jo! Ech sinn de Luca."
+      },
+      {
+       "wie": "Kolleegin",
+       "text": "Wou kommt Dir hier, Luca?"
+      },
+      {
+       "wie": "Luca",
+       "text": "Ech kommen aus Italien, mee ech wunnen zu Esch."
+      },
+      {
+       "wie": "Kolleegin",
+       "text": "Schwätzt Dir Franséisch?"
+      },
+      {
+       "wie": "Luca",
+       "text": "Jo, an Englesch an e bësse Lëtzebuergesch!"
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "quiz",
+     "titel": "Aufgab: Richteg oder falsch?",
+     "froen": [
+      {
+       "fro": "Luca kënnt aus Spuenien.",
+       "optiounen": [
+        "Richteg",
+        "Falsch"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Luca wunnt zu Esch.",
+       "optiounen": [
+        "Richteg",
+        "Falsch"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "Luca schwätzt Englesch.",
+       "optiounen": [
+        "Richteg",
+        "Falsch"
+       ],
+       "richteg": 0
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Wéi ee Land ass dat?",
+     "froen": [
+      {
+       "fro": "",
+       "optiounen": [
+        "Däitschland",
+        "d'Belsch",
+        "Frankräich"
+       ],
+       "richteg": 1,
+       "bild": "item-flag-be"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "Italien",
+        "Portugal",
+        "Brasilien"
+       ],
+       "richteg": 1,
+       "bild": "item-flag-pt"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "Polen",
+        "Spuenien",
+        "Lëtzebuerg"
+       ],
+       "richteg": 1,
+       "bild": "item-flag-es"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "Frankräich",
+        "Lëtzebuerg",
+        "Polen"
+       ],
+       "richteg": 1,
+       "bild": "item-flag-lu"
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Fëllt aus.",
+     "froen": [
+      {
+       "fro": "Laura kënnt aus Italien. Si schwätzt …",
+       "optiounen": [
+        "Italienesch",
+        "Spuenesch",
+        "Portugisesch"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "Piotr kënnt aus Polen. Hie schwätzt …",
+       "optiounen": [
+        "Däitsch",
+        "Polnesch",
+        "Englesch"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Ana kënnt aus Brasilien. Si schwätzt …",
+       "optiounen": [
+        "Spuenesch",
+        "Brasilianesch",
+        "Portugisesch"
+       ],
+       "richteg": 2
+      },
+      {
+       "fro": "Luc kënnt aus der Belsch. Hie schwätzt …",
+       "optiounen": [
+        "Franséisch",
+        "Englesch",
+        "Polnesch"
+       ],
+       "richteg": 0
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Wat sot Dir?",
+     "froen": [
+      {
+       "fro": "Dir verstitt näischt.",
+       "optiounen": [
+        "Ech verstinn net.",
+        "Méi lues, w.e.g.!",
+        "Merci!"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "D'Persoun schwätzt ze séier.",
+       "optiounen": [
+        "Äddi!",
+        "Méi lues, w.e.g.!",
+        "Ech kommen aus Polen."
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "Dir wëllt et nach eng Kéier héieren.",
+       "optiounen": [
+        "Ech verstinn net.",
+        "Super!",
+        "Kënnt Dir dat widderhuelen?"
+       ],
+       "richteg": 2
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "cours",
+     "titel": "Am Cours",
+     "items": [
+      {
+       "ic": "group",
+       "text": "An der Grupp – eis Klass: Wou kommen d'Leit aus der Klass hier? Maacht eng Lëscht op der Tafel. Wéi vill Länner? Wéi vill Sproochen?"
+      },
+      {
+       "ic": "pair",
+       "text": "Zu zwee: Frot Äre Partner: „Wou kënns du hier? Wéi eng Sprooche schwätz du?\""
+      },
+      {
+       "ic": "phone",
+       "text": "Um Handy – Sproochen-Journal: Notéiert een Dag laang: Wéi eng Sproochen héiert Dir op der Aarbecht, am Bus, am Buttek? Erzielt et der Klass."
+      }
+     ]
+    },
+    {
+     "tab": "kann",
+     "typ": "check",
+     "titel": "Dat kann ech!",
+     "items": [
+      "Ech kann soen, wou ech hierkommen.",
+      "Ech kann soen, wéi eng Sproochen ech schwätzen.",
+      "Ech kann soen: „Ech verstinn net\" an „Méi lues, w.e.g.!\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "nr": 5,
+   "titel": "D'Zuelen",
+   "zil": "Zielen, eng Telefonsnummer soen, froen, wat eppes kascht.",
+   "bild": "hero-zuelen",
+   "deeler": [
+    {
+     "tab": "wierder",
+     "typ": "kaarten",
+     "titel": "0 – 20",
+     "track": 13,
+     "items": [
+      {
+       "lb": "0",
+       "info": "null"
+      },
+      {
+       "lb": "1",
+       "info": "eent"
+      },
+      {
+       "lb": "2",
+       "info": "zwee"
+      },
+      {
+       "lb": "3",
+       "info": "dräi"
+      },
+      {
+       "lb": "4",
+       "info": "véier"
+      },
+      {
+       "lb": "5",
+       "info": "fënnef"
+      },
+      {
+       "lb": "6",
+       "info": "sechs"
+      },
+      {
+       "lb": "7",
+       "info": "siwen"
+      },
+      {
+       "lb": "8",
+       "info": "aacht"
+      },
+      {
+       "lb": "9",
+       "info": "néng"
+      },
+      {
+       "lb": "10",
+       "info": "zéng"
+      },
+      {
+       "lb": "11",
+       "info": "eelef"
+      },
+      {
+       "lb": "12",
+       "info": "zwielef"
+      },
+      {
+       "lb": "13",
+       "info": "dräizéng"
+      },
+      {
+       "lb": "14",
+       "info": "véierzéng"
+      },
+      {
+       "lb": "15",
+       "info": "fofzéng"
+      },
+      {
+       "lb": "16",
+       "info": "siechzéng"
+      },
+      {
+       "lb": "17",
+       "info": "siwwenzéng"
+      },
+      {
+       "lb": "18",
+       "info": "uechtzéng"
+      },
+      {
+       "lb": "19",
+       "info": "nonzéng"
+      },
+      {
+       "lb": "20",
+       "info": "zwanzeg"
+      }
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "tabell",
+     "titel": "21 – 1000",
+     "koppen": [
+      "",
+      ""
+     ],
+     "reien": [
+      [
+       "21 eenanzwanzeg",
+       "30 drësseg"
+      ],
+      [
+       "22 zweeanzwanzeg",
+       "40 véierzeg"
+      ],
+      [
+       "23 dräianzwanzeg",
+       "50 fofzeg"
+      ],
+      [
+       "24 véieranzwanzeg",
+       "60 sechzeg"
+      ],
+      [
+       "25 fënnefanzwanzeg",
+       "70 siwwenzeg"
+      ],
+      [
+       "…",
+       "80 achtzeg"
+      ],
+      [
+       "",
+       "90 nonzeg"
+      ],
+      [
+       "",
+       "100 honnert"
+      ],
+      [
+       "",
+       "1000 dausend"
+      ]
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "tipp",
+     "titel": "Gutt ze wëssen: d'n-Regel bei den Zuelen",
+     "items": [
+      "21 eenanzwanzeg · 31 eenandrësseg",
+      "41 eenavéierzeg · 51 eenafofzeg",
+      "61 eenasechzeg · 81 eenanachtzeg"
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "kaarten",
+     "titel": "Wat kascht dat?",
+     "items": [
+      {
+       "lb": "e Kaffi",
+       "info": "zwee Euro achtzeg",
+       "bild": "item-prod-kaffi"
+      },
+      {
+       "lb": "e Croissant",
+       "info": "een Euro véierzeg",
+       "bild": "item-prod-croissant"
+      },
+      {
+       "lb": "e Waasser",
+       "info": "zwee Euro zwanzeg",
+       "bild": "item-prod-waasser"
+      },
+      {
+       "lb": "eng Zeitung",
+       "info": "zwee Euro fofzeg",
+       "bild": "item-prod-zeitung"
+      },
+      {
+       "lb": "e Sandwich",
+       "info": "fënnef Euro nonzeg",
+       "bild": "item-prod-sandwich"
+      }
+     ]
+    },
+    {
+     "tab": "wierder",
+     "typ": "chips",
+     "titel": "Froen an äntweren",
+     "items": [
+      "Wat kascht e Kaffi?",
+      "E Kaffi kascht zwee Euro achtzeg."
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Telefonsnummeren",
+     "track": 14,
+     "rees": [
+      {
+       "wie": "Sarah",
+       "text": "Wéi ass Är Handysnummer?"
+      },
+      {
+       "wie": "Tom",
+       "text": "621 48 93 17."
+      },
+      {
+       "wie": "Sarah",
+       "text": "Merci! Ech schécken Iech e SMS."
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "dialog",
+     "titel": "Dialog – um Comptoir",
+     "track": 16,
+     "verstoppt": true,
+     "rees": [
+      {
+       "wie": "Clientin",
+       "text": "Moien! Wat kascht de Kaffi?"
+      },
+      {
+       "wie": "Verkeefer",
+       "text": "Zwee Euro fofzeg."
+      },
+      {
+       "wie": "Clientin",
+       "text": "An de Croissant?"
+      },
+      {
+       "wie": "Verkeefer",
+       "text": "Een Euro drësseg."
+      },
+      {
+       "wie": "Clientin",
+       "text": "Dann hätt ech gär e Kaffi an e Croissant."
+      },
+      {
+       "wie": "Verkeefer",
+       "text": "Dat mécht dräi Euro achtzeg."
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "quiz",
+     "titel": "Aufgab: Lauschtert. Wat sinn d'Präisser?",
+     "froen": [
+      {
+       "fro": "de Kaffi",
+       "optiounen": [
+        "2,50 €",
+        "2,80 €",
+        "2,20 €"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "de Croissant",
+       "optiounen": [
+        "1,40 €",
+        "1,30 €",
+        "3,10 €"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "zesummen",
+       "optiounen": [
+        "3,50 €",
+        "4,20 €",
+        "3,80 €"
+       ],
+       "richteg": 2
+      }
+     ]
+    },
+    {
+     "tab": "lauschteren",
+     "typ": "kaarten",
+     "titel": "Bingo",
+     "track": 15,
+     "items": [
+      {
+       "lb": "Bingo!",
+       "info": "Schreift 9 Zuelen tëscht 1 an 100. Lauschtert. Dir héiert all Är Zuelen? „Bingo!\""
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Wéi eng Zuel ass dat?",
+     "froen": [
+      {
+       "fro": "siechzéng",
+       "optiounen": [
+        "6",
+        "16",
+        "60"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "zwielef",
+       "optiounen": [
+        "12",
+        "20",
+        "2"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "véierzeg",
+       "optiounen": [
+        "14",
+        "4",
+        "40"
+       ],
+       "richteg": 2
+      },
+      {
+       "fro": "eenanzwanzeg",
+       "optiounen": [
+        "12",
+        "21",
+        "31"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "nonzeg",
+       "optiounen": [
+        "19",
+        "9",
+        "90"
+       ],
+       "richteg": 2
+      },
+      {
+       "fro": "dräianzwanzeg",
+       "optiounen": [
+        "23",
+        "32",
+        "33"
+       ],
+       "richteg": 0
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "D'n-Regel: wat ass richteg?",
+     "froen": [
+      {
+       "fro": "41",
+       "optiounen": [
+        "eenavéierzeg",
+        "eenanvéierzeg"
+       ],
+       "richteg": 0
+      },
+      {
+       "fro": "31",
+       "optiounen": [
+        "eenadrësseg",
+        "eenandrësseg"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "51",
+       "optiounen": [
+        "eenanfofzeg",
+        "eenafofzeg"
+       ],
+       "richteg": 1
+      },
+      {
+       "fro": "81",
+       "optiounen": [
+        "eenanachtzeg",
+        "eenaachtzeg"
+       ],
+       "richteg": 0
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "quiz",
+     "titel": "Wat kascht dat?",
+     "froen": [
+      {
+       "fro": "",
+       "optiounen": [
+        "fofzeg Euro nonzeg",
+        "fënnef Euro nonzeg",
+        "fënnef Euro néng"
+       ],
+       "richteg": 1,
+       "bild": "item-prod-sandwich"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "een Euro véierzeg",
+        "véier Euro eent",
+        "een Euro véierzéng"
+       ],
+       "richteg": 0,
+       "bild": "item-prod-croissant"
+      },
+      {
+       "fro": "",
+       "optiounen": [
+        "zwee Euro zwanzeg",
+        "zwanzeg Euro zwee",
+        "zwee Euro zwielef"
+       ],
+       "richteg": 0,
+       "bild": "item-prod-waasser"
+      }
+     ]
+    },
+    {
+     "tab": "ueben",
+     "typ": "cours",
+     "titel": "Am Cours",
+     "items": [
+      {
+       "ic": "group",
+       "text": "An der Grupp – Moien-Spill: Zielt zesumme vun 1 bis 50. All Persoun seet eng Zuel. Bei 7, 14, 21 … seet Dir net d'Zuel, mee „Moien!\""
+      },
+      {
+       "ic": "group",
+       "text": "An der Grupp – Bingo: Schreift 9 Zuelen tëscht 1 an 100. Eng Persoun liest Zuelen vir."
+      },
+      {
+       "ic": "pair",
+       "text": "Zu zwee – Telefonsnummeren: A liest vir, B schreift. Dann tauscht Dir."
+      },
+      {
+       "ic": "pair",
+       "text": "Zu zwee – Wat kascht dat? Frot Äre Partner no de Präisser."
+      },
+      {
+       "ic": "phone",
+       "text": "Um Handy: Wéi vill Prozent Batterie hutt Dir? Wéi vill Kontakter? Wéi vill Fotoen? Frot dräi Leit an der Klass."
+      }
+     ]
+    },
+    {
+     "tab": "kann",
+     "typ": "check",
+     "titel": "Dat kann ech!",
+     "items": [
+      "Ech kann vun 0 bis 100 zielen.",
+      "Ech kann meng Telefonsnummer soen.",
+      "Ech kann froen: „Wat kascht dat?\" an d'Äntwert verstoen."
+     ]
+    }
+   ]
+  }
+ ]
+}
